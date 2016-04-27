@@ -12,6 +12,6 @@
   + 删除按钮：（不解释了吧）
 * FAB：添加笔记
 * Overflow：
-  + Import Note：导入笔记（在note/目录下的json文件），**注意：** 当要导入的笔记的标题与当前存在的相同时会出现导入失败，以后准备改为覆盖或者忽略 :grey_question: 
+  + Import Note：导入笔记（在note/目录下的json文件），**注意：** 当要导入的笔记的标题与当前存在的相同时，只保留当前的
   + Export Note：导出笔记（以 yyyy-MM-dd HH:mm 的格式保存，相同时会**覆盖**）
   + Settings：跳转到设置界面
